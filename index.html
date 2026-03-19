@@ -10,6 +10,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     
     <style>
+        /* CSS স্টাইল */
         * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Hind Siliguri', sans-serif; }
         
         body { 
@@ -21,7 +22,7 @@
             align-items: center; 
         }
 
-        /* Navbar / Header */
+        /* Navbar / Header Section */
         header { 
             width: 100%; 
             padding: 12px 20px; 
@@ -55,7 +56,7 @@
             text-transform: uppercase;
         }
 
-        /* মেইন কন্টেন্ট এরিয়া */
+        /* মেইন বডি কন্টেন্ট */
         .main-container { 
             width: 100%; 
             max-width: 480px; 
@@ -63,7 +64,7 @@
             padding: 40px 20px; 
         }
 
-        /* ব্যানারে গেমিং লোগোটি */
+        /* ব্যানারে আপনার গেমিং লোগোটি */
         .main-banner { 
             width: 100%; 
             max-width: 320px; 
@@ -76,7 +77,7 @@
         h1 { font-size: 2.2rem; font-weight: 700; margin-bottom: 12px; line-height: 1.3; }
         .sub-description { font-size: 1.1rem; color: #d1d1d1; margin-bottom: 40px; line-height: 1.5; }
 
-        /* বাটন সেকশন */
+        /* বাটন ডিজাইন */
         .buttons-area { display: flex; flex-direction: column; gap: 20px; width: 100%; }
         
         .btn { 
@@ -95,31 +96,29 @@
             cursor: pointer; 
         }
 
-        /* হোভার ইফেক্ট (বাটনে মাউস নিলে বড় হবে) */
         .btn:hover { transform: translateY(-3px) scale(1.02); }
         .btn:active { transform: scale(0.96); }
 
-        /* ১. ভিডিও বাটন (লাল-গোলাপি) */
+        /* ভিডিও বাটন - পিঙ্ক গ্রেডিয়েন্ট */
         .btn-video { 
             background: linear-gradient(45deg, #ff0055, #ff5e62);
             box-shadow: 0 5px 20px rgba(255, 0, 85, 0.4); 
         }
         
-        /* ২. ডাউনলোড বাটন (আপনার জন্য কালারফুল গোল্ডেন গ্রেডিয়েন্ট) */
+        /* কালারফুল ডাউনলোড বাটন - নতুন প্রিমিয়াম লুক */
         .btn-colorful { 
-            background: linear-gradient(45deg, #f093fb 0%, #f5576c 100%); /* সুন্দর পিঙ্ক-পার্পল গ্রেডিয়েন্ট */
+            background: linear-gradient(45deg, #f093fb 0%, #f5576c 100%); 
             box-shadow: 0 5px 20px rgba(245, 87, 108, 0.4);
             color: #fff;
-            text-shadow: 0 1px 2px rgba(0,0,0,0.2);
         }
 
-        /* ৩. ওয়েব অ্যাপ বাটন (নীল-নেভি) */
+        /* ওয়েব অ্যাপ বাটন - ব্লু গ্রেডিয়েন্ট */
         .btn-blue { 
             background: linear-gradient(45deg, #2193b0, #6dd5ed);
             box-shadow: 0 5px 20px rgba(33, 147, 176, 0.4); 
         }
 
-        /* মোবাইল স্ক্রিনের জন্য */
+        /* মোবাইল স্ক্রিন রেসপনসিভ */
         @media (max-width: 400px) { 
             h1 { font-size: 1.8rem; } 
             .brand-name { font-size: 1.1rem; } 
@@ -129,7 +128,7 @@
 </head>
 <body>
 
-    <!-- হেডার সেকশন -->
+    <!-- Header সেকশন: লোগো এবং নাম -->
     <header>
         <div class="header-content">
             <!-- প্রোফাইল: মেয়েটি বসে থাকা ছবি -->
@@ -138,22 +137,22 @@
         </div>
     </header>
 
-    <!-- মেইন কন্টেন্ট -->
+    <!-- মেইন কন্টেন্ট সেকশন -->
     <div class="main-container">
-        <!-- ব্যানার: গেমিং লোগো -->
+        <!-- ব্যানার: আপনার গেমিং লোগো -->
         <img src="https://i.postimg.cc/QH1nhvtK/image.png" alt="Banner" class="main-banner">
 
         <h1>আপনি কি একজন <br> eSports প্লেয়ার?</h1>
         <p class="sub-description">গেম খেলে আপনি জিতে নিতে পারেন প্রতিদিন ১০০০-২০০০ টাকা পর্যন্ত রিওয়ার্ড</p>
 
         <div class="buttons-area">
-            <!-- ভিডিও বাটন -->
+            <!-- ভিডিও দেখে নিন বাটন -->
             <a href="#" class="btn btn-video">
                 <i class="fas fa-play-circle"></i> ভিডিও দেখে নিন
             </a>
 
-            <!-- কালারফুল ডাউনলোড বাটন (নতুন লুক) -->
-            <a href="https://short-url.org/1lYwH" class="btn btn-colorful">
+            <!-- কালারফুল ডাউনলোড বাটন: আপনার দেওয়া নতুন লিংকটি এখানে অ্যাড করা হয়েছে -->
+            <a href="https://upload.app/download/mre-sports/com.mresports/c6ae84fa098e8bc24969f320f1061a4562410d220fe81adf7c13971af3a00789" class="btn btn-colorful">
                 <i class="fas fa-download"></i> অ্যাপটি ডাউনলোড করুন
             </a>
 
