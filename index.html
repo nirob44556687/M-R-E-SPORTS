@@ -3,14 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>M R E SPORTS - Gaming Page</title>
+    <title>M R E SPORTS - Gaming Landing Page</title>
     <!-- গুগল ফন্ট: Hind Siliguri (বাংলা) -->
     <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&display=swap" rel="stylesheet">
     <!-- আইকন লাইব্রেরি: Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     
     <style>
-        /* CSS স্টাইল */
+        /* CSS ডিজাইন */
         * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Hind Siliguri', sans-serif; }
         
         body { 
@@ -22,7 +22,7 @@
             align-items: center; 
         }
 
-        /* Navbar / Header Section */
+        /* Navbar Section */
         header { 
             width: 100%; 
             padding: 12px 20px; 
@@ -38,7 +38,7 @@
         
         .header-content { display: flex; align-items: center; gap: 12px; }
 
-        /* প্রোফাইলে মেয়েটি বসে থাকা ছবি */
+        /* প্রোফাইল লোগো */
         .profile-img { 
             width: 45px; 
             height: 45px; 
@@ -56,7 +56,7 @@
             text-transform: uppercase;
         }
 
-        /* মেইন বডি কন্টেন্ট */
+        /* মেইন কন্টেন্ট এরিয়া */
         .main-container { 
             width: 100%; 
             max-width: 480px; 
@@ -64,7 +64,7 @@
             padding: 40px 20px; 
         }
 
-        /* ব্যানারে আপনার গেমিং লোগোটি */
+        /* ব্যানার ইমেজ */
         .main-banner { 
             width: 100%; 
             max-width: 320px; 
@@ -99,26 +99,26 @@
         .btn:hover { transform: translateY(-3px) scale(1.02); }
         .btn:active { transform: scale(0.96); }
 
-        /* ভিডিও বাটন - পিঙ্ক গ্রেডিয়েন্ট */
+        /* ১. ভিডিও বাটন (YouTube) */
         .btn-video { 
             background: linear-gradient(45deg, #ff0055, #ff5e62);
             box-shadow: 0 5px 20px rgba(255, 0, 85, 0.4); 
         }
         
-        /* কালারফুল ডাউনলোড বাটন - নতুন প্রিমিয়াম লুক */
+        /* ২. কালারফুল ডাউনলোড বাটন */
         .btn-colorful { 
             background: linear-gradient(45deg, #f093fb 0%, #f5576c 100%); 
             box-shadow: 0 5px 20px rgba(245, 87, 108, 0.4);
             color: #fff;
         }
 
-        /* ওয়েব অ্যাপ বাটন - ব্লু গ্রেডিয়েন্ট */
+        /* ৩. ওয়েব অ্যাপ বাটন (Telegram) */
         .btn-blue { 
             background: linear-gradient(45deg, #2193b0, #6dd5ed);
             box-shadow: 0 5px 20px rgba(33, 147, 176, 0.4); 
         }
 
-        /* মোবাইল স্ক্রিন রেসপনসিভ */
+        /* মোবাইল রেসপনসিভ */
         @media (max-width: 400px) { 
             h1 { font-size: 1.8rem; } 
             .brand-name { font-size: 1.1rem; } 
@@ -128,37 +128,35 @@
 </head>
 <body>
 
-    <!-- Header সেকশন: লোগো এবং নাম -->
+    <!-- হেডার: লোগো এবং নাম -->
     <header>
         <div class="header-content">
-            <!-- প্রোফাইল: মেয়েটি বসে থাকা ছবি -->
             <img src="https://i.postimg.cc/cvTKq5Mx/image.png" alt="Profile" class="profile-img">
             <span class="brand-name">M R E SPORTS</span>
         </div>
     </header>
 
-    <!-- মেইন কন্টেন্ট সেকশন -->
+    <!-- মেইন কন্টেন্ট -->
     <div class="main-container">
-        <!-- ব্যানার: আপনার গেমিং লোগো -->
         <img src="https://i.postimg.cc/QH1nhvtK/image.png" alt="Banner" class="main-banner">
 
         <h1>আপনি কি একজন <br> eSports প্লেয়ার?</h1>
         <p class="sub-description">গেম খেলে আপনি জিতে নিতে পারেন প্রতিদিন ১০০০-২০০০ টাকা পর্যন্ত রিওয়ার্ড</p>
 
         <div class="buttons-area">
-            <!-- ভিডিও দেখে নিন বাটন -->
-            <a href="#" class="btn btn-video">
-                <i class="fas fa-play-circle"></i> ভিডিও দেখে নিন
+            <!-- ভিডিও দেখে নিন (এখানে আপনার ইউটিউব ভিডিও লিংক দেওয়া হয়েছে) -->
+            <a href="https://youtu.be/mF_g_B9Lscg" target="_blank" class="btn btn-video">
+                <i class="fab fa-youtube"></i> ভিডিও দেখে নিন
             </a>
 
-            <!-- কালারফুল ডাউনলোড বাটন: আপনার দেওয়া নতুন লিংকটি এখানে অ্যাড করা হয়েছে -->
+            <!-- কালারফুল ডাউনলোড বাটন (আপনার দেওয়া আপলোড অ্যাপ লিংক) -->
             <a href="https://upload.app/download/mre-sports/com.mresports/c6ae84fa098e8bc24969f320f1061a4562410d220fe81adf7c13971af3a00789" class="btn btn-colorful">
                 <i class="fas fa-download"></i> অ্যাপটি ডাউনলোড করুন
             </a>
 
-            <!-- ওয়েব অ্যাপ বাটন -->
-            <a href="#" class="btn btn-blue">
-                ওয়েব অ্যাপে যান <i class="fas fa-arrow-right"></i>
+            <!-- ওয়েব অ্যাপে যান (আপনার দেওয়া টেলিগ্রাম লিংক) -->
+            <a href="https://t.me/SHOPBASE_BD" target="_blank" class="btn btn-blue">
+                ওয়েব অ্যাপে যান <i class="fab fa-telegram-plane"></i>
             </a>
         </div>
     </div>
