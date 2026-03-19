@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>M R E SPORTS - Gaming Page</title>
+    <!-- গুগল ফন্ট: Hind Siliguri (বাংলা) -->
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- আইকন লাইব্রেরি: Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Hind Siliguri', sans-serif; }
+        
+        body { 
+            background: linear-gradient(180deg, #0d0628 0%, #2a1261 100%); 
+            color: white; 
+            min-height: 100vh; 
+            display: flex; 
+            flex-direction: column; 
+            align-items: center; 
+        }
+
+        /* Navbar / Header */
+        header { 
+            width: 100%; 
+            padding: 12px 20px; 
+            display: flex; 
+            align-items: center; 
+            background: rgba(255, 255, 255, 0.05); 
+            backdrop-filter: blur(12px); 
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1); 
+            position: sticky; 
+            top: 0; 
+            z-index: 1000; 
+        }
+        
+        .header-content { display: flex; align-items: center; gap: 12px; }
+
+        /* প্রোফাইলে মেয়েটি বসে থাকা ছবি */
+        .profile-img { 
+            width: 45px; 
+            height: 45px; 
+            border-radius: 50%; 
+            object-fit: cover; 
+            border: 2px solid #ffcc00; 
+            background-color: #fff;
+        }
+
+        .brand-name { 
+            font-weight: 700; 
+            font-size: 1.3rem; 
+            letter-spacing: 1px; 
+            color: #ffffff; 
+            text-transform: uppercase;
+        }
+
+        /* মেইন কন্টেন্ট এরিয়া */
+        .main-container { 
+            width: 100%; 
+            max-width: 480px; 
+            text-align: center; 
+            padding: 40px 20px; 
+        }
+
+        /* ব্যানারে গেমিং লোগোটি */
+        .main-banner { 
+            width: 100%; 
+            max-width: 320px; 
+            margin-bottom: 30px; 
+            border-radius: 20px; 
+            filter: drop-shadow(0 15px 35px rgba(0,0,0,0.6));
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        h1 { font-size: 2.2rem; font-weight: 700; margin-bottom: 12px; line-height: 1.3; }
+        .sub-description { font-size: 1.1rem; color: #d1d1d1; margin-bottom: 40px; line-height: 1.5; }
+
+        /* বাটন সেকশন */
+        .buttons-area { display: flex; flex-direction: column; gap: 20px; width: 100%; }
+        
+        .btn { 
+            display: flex; 
+            align-items: center; 
+            justify-content: center; 
+            gap: 12px; 
+            padding: 16px; 
+            border-radius: 14px; 
+            text-decoration: none; 
+            color: white; 
+            font-weight: 700; 
+            font-size: 1.15rem; 
+            transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275); 
+            border: none; 
+            cursor: pointer; 
+        }
+
+        /* হোভার ইফেক্ট (বাটনে মাউস নিলে বড় হবে) */
+        .btn:hover { transform: translateY(-3px) scale(1.02); }
+        .btn:active { transform: scale(0.96); }
+
+        /* ১. ভিডিও বাটন (লাল-গোলাপি) */
+        .btn-video { 
+            background: linear-gradient(45deg, #ff0055, #ff5e62);
+            box-shadow: 0 5px 20px rgba(255, 0, 85, 0.4); 
+        }
+        
+        /* ২. ডাউনলোড বাটন (আপনার জন্য কালারফুল গোল্ডেন গ্রেডিয়েন্ট) */
+        .btn-colorful { 
+            background: linear-gradient(45deg, #f093fb 0%, #f5576c 100%); /* সুন্দর পিঙ্ক-পার্পল গ্রেডিয়েন্ট */
+            box-shadow: 0 5px 20px rgba(245, 87, 108, 0.4);
+            color: #fff;
+            text-shadow: 0 1px 2px rgba(0,0,0,0.2);
+        }
+
+        /* ৩. ওয়েব অ্যাপ বাটন (নীল-নেভি) */
+        .btn-blue { 
+            background: linear-gradient(45deg, #2193b0, #6dd5ed);
+            box-shadow: 0 5px 20px rgba(33, 147, 176, 0.4); 
+        }
+
+        /* মোবাইল স্ক্রিনের জন্য */
+        @media (max-width: 400px) { 
+            h1 { font-size: 1.8rem; } 
+            .brand-name { font-size: 1.1rem; } 
+            .btn { font-size: 1rem; padding: 14px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- হেডার সেকশন -->
+    <header>
+        <div class="header-content">
+            <!-- প্রোফাইল: মেয়েটি বসে থাকা ছবি -->
+            <img src="https://i.postimg.cc/cvTKq5Mx/image.png" alt="Profile" class="profile-img">
+            <span class="brand-name">M R E SPORTS</span>
+        </div>
+    </header>
+
+    <!-- মেইন কন্টেন্ট -->
+    <div class="main-container">
+        <!-- ব্যানার: গেমিং লোগো -->
+        <img src="https://i.postimg.cc/QH1nhvtK/image.png" alt="Banner" class="main-banner">
+
+        <h1>আপনি কি একজন <br> eSports প্লেয়ার?</h1>
+        <p class="sub-description">গেম খেলে আপনি জিতে নিতে পারেন প্রতিদিন ১০০০-২০০০ টাকা পর্যন্ত রিওয়ার্ড</p>
+
+        <div class="buttons-area">
+            <!-- ভিডিও বাটন -->
+            <a href="#" class="btn btn-video">
+                <i class="fas fa-play-circle"></i> ভিডিও দেখে নিন
+            </a>
+
+            <!-- কালারফুল ডাউনলোড বাটন (নতুন লুক) -->
+            <a href="https://short-url.org/1lYwH" class="btn btn-colorful">
+                <i class="fas fa-download"></i> অ্যাপটি ডাউনলোড করুন
+            </a>
+
+            <!-- ওয়েব অ্যাপ বাটন -->
+            <a href="#" class="btn btn-blue">
+                ওয়েব অ্যাপে যান <i class="fas fa-arrow-right"></i>
+            </a>
+        </div>
+    </div>
+
+</body>
+</html>
